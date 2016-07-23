@@ -15,3 +15,10 @@ Note that this PR only needs the text of the documents, so no preprocessing step
 * `annotateSyntax` (Boolean, default false) whether or not to annote tokens and dependency edges. If this is true, annotations of the type "Token" and "Sentence" are placed in the output annotation set.
 * `applicationName` (String, default "GateTaggerGoogleNLP") the aplication name to send to the Google service.
 * `containingAnnotationType` (String, no default) if this is specified, then the service is invoked separately for the text covered by each of the annotations of this type in the input annotation set. If a document does not contain any such annotation, nothing is done for that document. 
+* `inputAnnotationSet` (String, default is empty, indiciating the default annotation set) This is only relevant if the `containingAnnotaitonType` is set, in that case it indicates the annotation set for the containing annotations. 
+* `keyFileUrl` (URL, no default) the location of the JSON service account key downloaded from the Google cloud console. This is a json file that should contain the fields `private_key` and `project_id`, among others, and the field `type` with the value `service_account`. If this is not specified, the plugin expects the environment variable `GOOGLE_APPLICATION_CREDENTIALS` to be set to the location of that file.
+* `languageCode` (String, default empty) The language code for the language of the text to be processed. As of this writing Google supports the languages English (language code "en"), Spanish (code "es") and Japanese (code "jp")
+* `outputAnnotationSet` (String, default "GoogleNLP") the name of the annotation set where the gnerated annotations are placed
+
+## Generated Annotations
+
