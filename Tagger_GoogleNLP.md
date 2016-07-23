@@ -27,7 +27,14 @@ The following annotations and features are generated, depending on which of the 
 * `Token`
   * `category`: the POS tag
   * `root`: the lemma
+  * `depLabel`: the label of the dependency edge for this token
+  * `headId`: the annotation id of the Token annotaton the is the head this annotation connects to via the edge
 * `Entity`:
-* `Sentence`:
-* `Language`:
+  * `salience`: The salience score associated with the entity in the [0, 1.0] range. See https://cloud.google.com/natural-language/reference/rest/v1beta1/Entity
+  * `type`: one of the entity types listed here: https://cloud.google.com/natural-language/reference/rest/v1beta1/Entity#Type
+  * `wikipedia_url`: the URL of the Wikipedia page for this entity
+* `Sentence`: The sentences found, no features
+* `Language`: This is added if the languageCode parameter has been left blank
+  * `lang`: the language code of the aut-detected langyuage
 * `Sentiment`:
+  * `magnitude`, `polarity`: see https://cloud.google.com/natural-language/reference/rest/v1beta1/Sentiment
