@@ -22,3 +22,12 @@ Note that this PR only needs the text of the documents, so no preprocessing step
 
 ## Generated Annotations
 
+The following annotations and features are generated, depending on which of the three flags `annotateEntities`, `annotateSentiment`, and `annotateSyntax` are set to true:
+
+* `Token`
+  * `category`: the POS tag
+  * `root`: the lemma
+* `Entity`:
+* `Sentence`:
+* `Language`:
+* `Sentiment`:
